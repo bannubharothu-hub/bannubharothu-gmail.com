@@ -1,0 +1,6 @@
+{
+  "name": "One Vision. Multiple Innovations.",
+  "description": "One Platform. Infinite Business Possibilities. All-in-one multilingual AI-powered small business management platform for billing, inventory, CRM, expenses, analytics, marketing, and business planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
